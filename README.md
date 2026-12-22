@@ -4,7 +4,7 @@ A curated pack of **70 minimalist black-and-white animal wallpapers** formatted 
 
 > **Not compatible with Stock OS:** these files use `2-bit` BMP format and are intended for **CrossPoint / CrossInk** only.
 
-![Preview](previews/grid.jpg)
+![Preview](Previews/Preview.png)
 
 ## Specs
 
