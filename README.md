@@ -45,8 +45,9 @@ microSD (root)/
 ### Step-by-Step Installation
 
 1. **Download and extract the pack**
-   - Grab the `v1.0.0` `.zip` from **Releases** (or copy the files inside `sleep/` in this repository).
-   - Extract the files into a temporary folder on your computer and confirm you have **`01.bmp` through `70.bmp`** (~94 KB each, ~6.4 MB total).
+   **Copy the 70 new wallpapers**
+   - Copy **`01.bmp` through `70.bmp`** into your existing **`sleep/`** or **`.sleep/`** folder on the microSD card root (or copy the **`.sleep/`** folder straight to the root if none exists yet).
+   - Confirm the folder contains **70 `.bmp` files** (~6.4 MB total).
 
 2. **Connect the microSD card and show hidden files**
    - Insert your Xteink X4 microSD card into your computer.
